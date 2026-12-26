@@ -1,0 +1,26 @@
+WATTS UP – STEG 1
+================
+
+Filer:
+- index.html: startsidan
+- style.css: layout, färger, typografi och mobilanpassning
+- script.js: mobilmeny
+- images/: bilder och logotyper från den uppladdade webbplatskopian
+
+Testa:
+1. Packa upp ZIP-filen.
+2. Öppna index.html i Chrome.
+3. Vimeo-klippen kräver internetanslutning.
+
+Viktigt före publicering:
+- Kontaktformuläret använder formulär-endpointen och de dolda fält som fanns i den
+  sparade Sitebuilder-sidan. Det är inte verifierat att tjänsten fortsätter acceptera
+  formulär efter flytt till ny webbplats/domän. Testa genom att skicka ett provmeddelande.
+- Frågor & svar länkar till den nuvarande wattsup.se-sidan eftersom den separata FAQ-sidan
+  inte ingick i den uppladdade ZIP-filen.
+- Vimeo-klippen laddas från Vimeo.
+- Hero-bakgrunden använder en lokal bandbild som fanns i ZIP-filen. Den ursprungliga
+  Sitebuilder-bakgrundsbilden låg som extern resurs och fanns inte med i nedladdningen.
+- Detta är en fristående återskapning av startsidans innehåll och struktur, inte en
+  garanterat pixelperfekt kopia av Sitebuilder-sidan. Jämför lokalt i webbläsaren före
+  publicering.
