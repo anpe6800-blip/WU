@@ -269,7 +269,7 @@ a {
   display: block;
   overflow: hidden;
   color: #fff;
-  background: #090909 url("images/DSC09069.jpg") center 76% / cover no-repeat;
+  background: #090909 url("images/DSC09069.JPG") center 76% / cover no-repeat;
 }
 
 .hero::before {
@@ -416,7 +416,7 @@ a {
 
 .section-heading > p:not(.eyebrow) {
   color: #ffffff;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .section-heading.light > p:not(.eyebrow) {
@@ -659,7 +659,7 @@ a {
 
 .why-copy > p:not(.eyebrow) {
   color: #ffffff;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .why h3 {
@@ -670,7 +670,7 @@ a {
 }
 
 .why h4 {
-  color: #ffffff;
+  color: #dd3c3c;
 }
 
 .feature {
@@ -689,7 +689,7 @@ a {
   display: block;
   width: 50px;
   height: 1px;
-  background-color: #b93131;
+  background-color: #dfdfdf;
   margin-top: 5px;
   transform: scaleX(0.15);
   transform-origin: left center;
@@ -703,7 +703,7 @@ a {
 .feature p {
   margin: 0;
   color: #ffffff;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 /* ==========================================================================
@@ -713,7 +713,7 @@ a {
 .event-types {
   background:
     linear-gradient(rgba(0, 0, 0, 0.70), rgba(0, 0, 0, 0.85)),
-    url("images/DSC09778_sv.jpg") center center / cover no-repeat;
+    url("images/DSC09778_sv.JPG") center center / cover no-repeat;
   color: #ffffff;
 }
 
@@ -731,7 +731,7 @@ a {
   background: #fff;
   display: grid;
   grid-template-columns: 38% 1fr;
-  height: 190px;
+  height: 210px;
   min-height: 0;
   border-radius: 10px;
   overflow: hidden;
@@ -777,8 +777,8 @@ a {
 }
 
 .event-card p {
-  font-size: 13px;
-  color: #444444;
+  font-size: 14px;
+  color: #161616;
   margin: 15px;
 }
 
@@ -974,7 +974,7 @@ a {
 
 .gigs-copy p:not(.eyebrow) {
   color: #ffffff;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .faq {
@@ -1055,7 +1055,7 @@ a {
 
 .contact-inner > p:not(.eyebrow) {
   color: #e0e0e0;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .social-icons {
@@ -1393,13 +1393,13 @@ a {
   }
 
   .logo-strip {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px 18px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 10px;
   }
 
   .logo-strip img {
-    max-width: 80px;
-    height: 80px;
+    max-width: 85px;
+    height: 85px;
   }
 
   .video-grid,
@@ -1455,7 +1455,7 @@ a {
   }
 
   .hero .eyebrow {
-    font-size: 9px;
+    font-size: 10px;
     max-width: 290px;
     margin: 0 auto 12px 0;
     line-height: 1.5;
@@ -1543,8 +1543,8 @@ a {
   }
 
   .logo-strip img {
-    max-width: 70px;
-    height: 70px;
+    max-width: 80px;
+    height: 80px;
   }
 
   .hero-content {
