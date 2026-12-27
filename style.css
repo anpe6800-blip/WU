@@ -198,7 +198,7 @@ a {
 
 .brand img {
   width: 205px;
-  max-height: 68px;
+  max-height: 72px;
   object-fit: contain;
 }
 
@@ -1394,7 +1394,7 @@ a {
 
   .logo-strip {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px 10px;
+    gap: 25px 0px;
   }
 
   .logo-strip img {
