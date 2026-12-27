@@ -59,12 +59,12 @@
 
 .subpage-eyebrow {
   color: rgba(88, 88, 88);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 400;
 }
 
 .subpage-hero h1 {
-  font-size: clamp(40px, 7vw, 60px);
+  font-size: clamp(32px, 7vw, 60px);
   line-height: 1;
   letter-spacing: -0.03em;
   margin: 0 0 18px;
@@ -426,7 +426,7 @@
 
   .faq-answer {
     padding: 0 18px 18px;
-    font-size: 13.5px;
+    font-size: 14px;
   }
 }
 

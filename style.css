@@ -97,7 +97,7 @@ a {
   justify-content: center;
   min-height: 48px;
   padding: 5px 17px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 1.2px;
   border: 1px solid transparent;
@@ -517,7 +517,7 @@ a {
   overflow: hidden;
   background:
     linear-gradient(rgba(0, 0, 0, .70), rgba(0, 0, 0, .90)),
-    url("images/_MG_9728.jpg") center center / cover no-repeat;
+    url("images/_MG_9728.jpg") center 65% / cover no-repeat;
   color: #fff;
   padding-top: 140px;
   padding-bottom: 180px;
@@ -552,7 +552,7 @@ a {
 }
 
 .video-card {
-  background: #2c2c2c;
+  background: #0f0f0f;
   padding: 10px;
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -583,7 +583,7 @@ a {
 }
 
 .video-card h3 {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 1.5px;
   margin: 12px 8px 7px;
 }
@@ -598,7 +598,7 @@ a {
 
 .logo-strip {
   width: 100%;
-  max-width: 750px;
+  max-width: 800px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -680,7 +680,7 @@ a {
 }
 
 .feature h4 {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-size: 17px;
 }
 
@@ -690,7 +690,7 @@ a {
   width: 50px;
   height: 1px;
   background-color: #dfdfdf;
-  margin-top: 5px;
+  margin-top: 10px;
   transform: scaleX(0.15);
   transform-origin: left center;
   transition: transform 0.55s var(--ease-punch);
@@ -887,7 +887,7 @@ a {
 
 .spotlight-pull {
   margin: 0;
-  font-size: clamp(1.15rem, 1.8vw, 1.65rem);
+  font-size: clamp(1.25rem, 1.8vw, 1.65rem);
   font-weight: 900;
   line-height: 1.08;
   letter-spacing: -0.02em;
@@ -974,7 +974,7 @@ a {
 
 .gigs-copy p:not(.eyebrow) {
   color: #ffffff;
-  font-size: 16px;
+  font-size: 15px;
 }
 
 .faq {
@@ -1055,7 +1055,7 @@ a {
 
 .contact-inner > p:not(.eyebrow) {
   color: #e0e0e0;
-  font-size: 16px;
+  font-size: 15px;
 }
 
 .social-icons {
@@ -1197,7 +1197,7 @@ a {
 @media (max-width: 1024px) {
   .events-showcase__inner {
     grid-template-columns: 1fr;
-    gap: 60px;
+    gap: 30px;
   }
 
   .events-showcase__copy {
@@ -1534,7 +1534,7 @@ a {
   }
 
   .event-card h3 { font-size: 14px; }
-  .event-card p { font-size: 12px; }
+  .event-card p { font-size: 13px; }
 }
 
 @media (max-width: 380px) {
