@@ -1011,7 +1011,7 @@ a {
 .facebook-section {
   width: 100%;
   margin: 0;
-  padding: 80px 20px 120px;
+  padding: 120px 20px 120px;
   overflow: hidden;
   text-align: center;
   background:
@@ -1019,8 +1019,25 @@ a {
     url("images/mediaflöde.jpg") center center / cover no-repeat scroll;
 }
 
+.facebook-section .section-heading {
+  margin-bottom: 0;
+}
+
+.facebook-section .section-heading h2 {
+  margin-bottom: 1rem; /* byt ut mot samma värde som övriga sektioner har */
+}
+
+.facebook-section .social-lead {
+  margin-top: 0;
+  margin-bottom: 1.5rem; /* matcha övriga sektioners ingress/brödtext */
+}
+
 .facebook-section h2 {
   color: #ffffff;
+}
+
+.facebook-section .social-lead {
+  color: #ffff;
 }
 
 .facebook-feed {
@@ -1057,7 +1074,7 @@ a {
 }
 
 .contact-inner {
-  max-width: 780px;
+  max-width: 760px;
   margin: auto;
   text-align: center;
 }
