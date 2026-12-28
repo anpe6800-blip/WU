@@ -275,8 +275,8 @@ a {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(0, 0, 0, .91) 0%,
-    rgba(0, 0, 0, .85) 48%,
+    rgba(0, 0, 0, .95) 0%,
+    rgba(0, 0, 0, .89) 48%,
     rgba(0, 0, 0, .36) 100%
   );
   z-index: 0;
@@ -323,7 +323,7 @@ a {
 }
 
 .hero h1 {
-  font-size: clamp(42px, 10vw, 80px);
+  font-size: clamp(42px, 10vw, 100px);
   letter-spacing: -2px;
   line-height: .95;
   margin: 0 0 14px;
@@ -335,15 +335,15 @@ a {
   width: 235px;
   height: 1px;
   margin: 18px 0 20px;
-  background: #fff;
+  background: #e93e3e;
   opacity: 0.9;
   flex: 0 0 auto;
 }
 
 .hero h2 {
-  font-size: clamp(23px, 3vw, 38px);
+  font-size: clamp(23px, 3vw, 42px);
   line-height: 1.2;
-  margin: 0 0 100px;
+  margin: 0 0 80px;
   font-weight: 850;
 }
 
@@ -486,7 +486,7 @@ a {
   justify-content: center;
   width: 36px;
   height: 36px;
-  color: #cc432b;
+  color: #d3452c;
   flex-shrink: 0;
 }
 
