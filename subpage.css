@@ -1,7 +1,3 @@
-/* ==========================================================================
-   WATTS UP – UNDERSIDA (FRÅGOR & SVAR)
-   ========================================================================== */
-
 .hero-actions,
 .subpage-cta-strip,
 .return-actions {
@@ -259,9 +255,9 @@
 
 /* Container för kollaget */
 .collage-section {
-  background-color: #252525; /* Valfri avvikande färg mot sektionen innan */
-  color: #fff;
-  padding: 64px 0;
+   position: relative;
+   padding: 24px max(5vw, 24px);
+   overflow: visible;
 }
 
 .collage-container {
@@ -284,22 +280,17 @@
 /* Gemensamma stilar för alla bilder */
 
 .collage-item {
-  position: relative;
   overflow: hidden;
-  padding: 5px;                 /* Ramens tjocklek */
-  background: #fff;             /* Ramens färg */
-  border-radius: 4px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  z-index: 1;
+  border-radius: 6px;
+  background: #141414;
 }
 
 .collage-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
   display: block;
-  border-radius: 2px;           /* Lite mjukare innerhörn */
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 30%;
 }
 
 /* Hover-effekt för lite liv */
@@ -310,7 +301,7 @@
 }
 
 /* POSITIONERING ENLIGT BILDEN (Desktop > 768px) */
-@media (min-width: 768px) {
+@media (min-width: 650px) {
 
   /* Bild 1: Uppe i mitten */
   .item-top-middle {
@@ -325,7 +316,7 @@
   .item-top-left {
     grid-column: 1 / span 5;
     grid-row: 4 / span 4;
-    transform: rotate(-2deg);
+    transform: rotate(-3deg);
     aspect-ratio: 4 / 3;
     z-index: 2;
   }
@@ -333,7 +324,7 @@
   /* Bild 3: Mitten till vänster */
   .item-mid-left {
     grid-column: 1 / span 5;
-    grid-row: 8 / span 4;
+    grid-row: 7 / span 4;
     transform: rotate(1.5deg) translateY(-10px);
     aspect-ratio: 4 / 3;
     z-index: 3;
@@ -342,16 +333,16 @@
   /* Bild 4: Den stora högra stående bilden */
   .item-tall-right {
     grid-column: 6 / span 7;
-    grid-row: 5 / span 7;
-    transform: rotate(1deg);
+    grid-row: 4 / span 7;
+    transform: rotate(2deg);
     aspect-ratio: 3 / 4;
-    z-index: 4; /* Ligger något över de andra */
+    z-index: 2; /* Ligger något över de andra */
   }
 
   /* Bild 5: Nere till vänster  */
   .item-bottom-left {
     grid-column: 2 / span 6;
-    grid-row: 12 / span 4;
+    grid-row: 10 / span 4;
     transform: rotate(-3deg) translateY(-25px);
     aspect-ratio: 4 / 3;
     z-index: 5;
@@ -359,16 +350,33 @@
 
   /* Bild 6: Nere till höger  */
   .item-bottom-right {
-    grid-column: 7 / span 6;
-    grid-row: 12 / span 4;
+    grid-column: 6 / span 6;
+    grid-row: 10 / span 4;
     transform: rotate(2deg) translateY(-15px) translateX(15px);
     aspect-ratio: 4 / 3;
-    z-index: 2;
+    z-index: 5;
   }
 }
 
-/* MOBILANPASSNING (< 768px) */
-@media (max-width: 767px) {
+@media (min-width: 651px) and (max-width: 1450px) {
+.collage-section,
+  .subpage-collage {
+    padding-left: max(5vw, 24px);
+    padding-right: max(5vw, 24px);
+    box-sizing: border-box;
+  }
+
+  .collage-section img,
+  .subpage-collage img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* MOBILANPASSNING (< 650px) */
+@media (max-width: 650px) {
   .collage-grid {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
@@ -388,6 +396,19 @@
   }
 }
 
+.collage-item.item-tall-right {
+  aspect-ratio: 3 / 4; /* eller 4 / 5 */
+  height: auto;
+  overflow: hidden;
+}
+
+.collage-item.item-tall-right img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto; /* förhindrar att en generell 4/3-regel på img vinner */
+  object-fit: cover;
+  object-position: center;
+}
 
 
 .footer-links {

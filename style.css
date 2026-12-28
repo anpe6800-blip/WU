@@ -1,6 +1,4 @@
 
-/* Watts Up – fristående version av startsidan */
-
 :root {
   --black: #090909;
   --panel: #141414;
@@ -54,7 +52,7 @@ a {
 }
 
 .text-link {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -310,7 +308,7 @@ a {
   width: 100%;
   max-width: var(--max);
   margin: 0 auto;
-  padding: clamp(50px, 10vw, 120px) 0;
+  padding: clamp(50px, 10vw, 70px) 0;
 }
 
 .hero-content > * {
@@ -322,7 +320,7 @@ a {
   letter-spacing: 3px;
   font-weight: 500;
   color: rgb(104, 104, 104);
-  margin: 0 0 16px;
+  margin: 30px 0 16px;
 }
 
 .hero h1 {
@@ -346,7 +344,7 @@ a {
 .hero h2 {
   font-size: clamp(23px, 3vw, 38px);
   line-height: 1.2;
-  margin: 0 0 70px;
+  margin: 0 0 100px;
   font-weight: 850;
 }
 
@@ -393,7 +391,7 @@ a {
    ========================================================================== */
 
 .section-pad {
-  padding: 125px max(6vw, 24px);
+  padding: 125px max(16vw, 24px);
 }
 
 .section-heading {
@@ -431,7 +429,7 @@ a {
   --gold-tone: #e2be6a;
   background: #1d1d1d;
   color: var(--white);
-  padding: clamp(50px, 8vw, 95px) max(5vw, 24px);
+  padding: clamp(50px, 8vw, 95px) max(10vw, 24px);
   overflow: hidden;
 }
 
@@ -638,7 +636,7 @@ a {
 
 .why {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: 7vw;
   align-items: stretch;
   width: 100%;
@@ -657,44 +655,58 @@ a {
   border-radius: 8px;
 }
 
+.why-copy {
+  max-width: 60ch;
+}
+
 .why-copy > p:not(.eyebrow) {
-  color: #ffffff;
+  color: rgba(247, 247, 247, 0.9);
   font-size: 16px;
+  line-height: 1.7;
+  max-width: 58ch;
 }
 
 .why h3 {
-  font-size: 14px;
-  letter-spacing: 2px;
-  margin: 35px 0 10px;
-  color: #dd3c3c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  margin: 35px 0 18px;
+  color: #ff6b6b;
 }
 
 .why h4 {
-  color: #dd3c3c;
+  color: #ffffff;
 }
 
 .feature {
-  padding: 12px 0;
-  margin: 10px 0;
+  padding: 18px 0;
+  margin: 0;
   position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.feature:last-child {
+  border-bottom: 0;
 }
 
 .feature h4 {
   margin: 0 0 10px;
-  font-size: 17px;
+  font-size: 18px;
+  letter-spacing: 0.04em;
 }
 
-.feature h4::after {
+/*   .feature h4::after {
   content: "";
   display: block;
-  width: 50px;
+  width: 36px;
   height: 1px;
   background-color: #dfdfdf;
-  margin-top: 10px;
+  margin-top: 8px;
+  opacity: 0.7;
   transform: scaleX(0.15);
   transform-origin: left center;
   transition: transform 0.55s var(--ease-punch);
-}
+}    */
 
 .feature.is-visible h4::after {
   transform: scaleX(1);
@@ -702,9 +714,12 @@ a {
 
 .feature p {
   margin: 0;
-  color: #ffffff;
+  max-width: 61ch;
+  color: rgba(247, 247, 247, 0.88);
   font-size: 15px;
+  line-height: 1.72;
 }
+
 
 /* ==========================================================================
    TYPER AV EVENEMANG
@@ -777,7 +792,7 @@ a {
 }
 
 .event-card p {
-  font-size: 14px;
+  font-size: 14.5px;
   color: #161616;
   margin: 15px;
 }
@@ -1184,7 +1199,7 @@ a {
 
   .hero-content {
     width: 100%;
-    padding-left: max(5vw, 24px);
+    padding-left: max(10vw, 24px);
     padding-right: max(5vw, 24px);
     margin-left: 0;
   }
@@ -1266,6 +1281,26 @@ a {
     font-size: 12px;
     line-height: 1.45;
     margin: 0;
+  }
+
+  .why {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .why-image {
+    order: 0;
+    height: auto;
+  }
+
+  .why-image img {
+    height: auto;
+    max-height: 360px;
+  }
+
+  .why-copy {
+    order: 1;
+    max-width: none;
   }
 }
 
