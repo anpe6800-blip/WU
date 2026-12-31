@@ -73,10 +73,9 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   function getPerPage() {
-    if (window.innerWidth <= 600) return 1;
-    if (window.innerWidth <= 900) return 2;
-    return 3;
-  }
+  if (window.innerWidth <= 800) return 2; // 1 kolumn x 2 rader
+  return 4; // 2 kolumner x 2 rader
+}
 
   let perPage = getPerPage();
   let page = 0;
