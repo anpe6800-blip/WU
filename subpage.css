@@ -75,7 +75,7 @@
 }
 
 .faq-page {
-  background: #1d1d1d;
+  background: #181818;
 }
 
 .faq-container {
@@ -155,7 +155,7 @@
   margin: 0;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   .faq-item summary {
     padding: 16px 18px;
     font-size: 14.5px;
@@ -282,7 +282,7 @@
 .collage-item {
   overflow: hidden;
   border-radius: 6px;
-  background: #141414;
+  background: #0c0c0c;
 }
 
 .collage-item img {
@@ -429,6 +429,10 @@
 }
 
 @media (max-width: 650px) {
+  .subpage-eyebrow {
+    font-size: 8px;
+  }  
+  
   .subpage-hero {
     padding: 64px 20px 56px;
   }

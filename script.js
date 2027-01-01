@@ -303,12 +303,28 @@ window.addEventListener("load", () => {
    LOGOTYPE-SNURRA
    ========================================================================== */
 
-const marqueeTrack = document.querySelector(".client-marquee__track");
-const marqueeGroup = marqueeTrack?.querySelector(".client-marquee__group");
+document.addEventListener('DOMContentLoaded', async () => {
+  const marqueeTrack = document.querySelector('.client-marquee__track');
+  const marqueeGroup = marqueeTrack?.querySelector('.client-marquee__group');
+  if (!marqueeTrack || !marqueeGroup || marqueeTrack.dataset.cloned === 'true') return;
 
-if (marqueeTrack && marqueeGroup && !marqueeTrack.dataset.cloned) {
+  const imgs = Array.from(marqueeGroup.querySelectorAll('img'));
+  await Promise.all(
+    imgs.map((img) =>
+      img.complete
+        ? Promise.resolve()
+        : new Promise((resolve) => {
+            img.addEventListener('load', resolve, { once: true });
+            img.addEventListener('error', resolve, { once: true });
+          })
+    )
+  );
+
+  marqueeTrack.querySelectorAll('[data-marquee-clone="true"]').forEach((el) => el.remove());
+
   const clone = marqueeGroup.cloneNode(true);
-  clone.setAttribute("aria-hidden", "true");
+  clone.setAttribute('aria-hidden', 'true');
+  clone.dataset.marqueeClone = 'true';
   marqueeTrack.appendChild(clone);
-  marqueeTrack.dataset.cloned = "true";
-}
+  marqueeTrack.dataset.cloned = 'true';
+});
