@@ -297,3 +297,18 @@ window.addEventListener("load", () => {
     setTimeout(() => scrollToTarget(window.location.hash, true), 120);
   }
 });
+
+
+/* ==========================================================================
+   LOGOTYPE-SNURRA
+   ========================================================================== */
+
+const marqueeTrack = document.querySelector(".client-marquee__track");
+const marqueeGroup = marqueeTrack?.querySelector(".client-marquee__group");
+
+if (marqueeTrack && marqueeGroup && !marqueeTrack.dataset.cloned) {
+  const clone = marqueeGroup.cloneNode(true);
+  clone.setAttribute("aria-hidden", "true");
+  marqueeTrack.appendChild(clone);
+  marqueeTrack.dataset.cloned = "true";
+}
