@@ -266,7 +266,7 @@ a {
   display: block;
   overflow: hidden;
   color: #fff;
-  background: #090909 url("images/DSC09069.JPG") center 76% / cover no-repeat;
+  background: #090909 url("images/bernsgif.gif") center 56% / cover no-repeat;
 }
 
 .hero::before {
@@ -275,9 +275,9 @@ a {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(0, 0, 0, .90) 0%,
-    rgba(0, 0, 0, .89) 48%,
-    rgba(0, 0, 0, .26) 100%
+    rgba(0, 0, 0, .26) 0%,
+    rgba(0, 0, 0, .69) 48%,
+    rgba(0, 0, 0, .96) 100%
   );
   z-index: 0;
   pointer-events: none;
