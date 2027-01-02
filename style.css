@@ -276,8 +276,8 @@ a {
   background: linear-gradient(
     90deg,
     rgba(0, 0, 0, .26) 0%,
-    rgba(0, 0, 0, .69) 48%,
-    rgba(0, 0, 0, .96) 100%
+    rgba(0, 0, 0, .39) 40%,
+    rgba(0, 0, 0, .95) 95%
   );
   z-index: 0;
   pointer-events: none;
@@ -1709,7 +1709,7 @@ a {
   }
 
   .hero .eyebrow {
-    font-size: 8px;
+    font-size: 9px;
     max-width: 290px;
     margin: 0 auto 12px 0;
     line-height: 1.5;
